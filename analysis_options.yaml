@@ -1,0 +1,15 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - web/**
+  errors:
+    # Flutter 3.50+ помечает package:flutter/material.dart как deprecated
+    # в пользу material_ui; шаблон практики использует material.dart.
+    deprecated_member_use: ignore
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
